@@ -1,0 +1,1 @@
+g++ -std=c++17 -O2 -o task2 task2.cpp -lGL -lGLEW -lGLU -lglut && ./task2
